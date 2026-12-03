@@ -3,14 +3,14 @@
   "title": "دلار آمریکا",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-02 12:52:01",
-  "total_records": 1228,
+  "updated_at": "2026-12-03 15:22:47",
+  "total_records": 1229,
   "latest": {
-    "timestamp": 1796203321,
-    "date": "2026-12-02",
-    "price": 298862,
-    "price_toman": 298862,
-    "price_irr": 2988620
+    "timestamp": 1796298767,
+    "date": "2026-12-03",
+    "price": 303268,
+    "price_toman": 303268,
+    "price_irr": 3032680
   },
   "history": [
     {
@@ -8608,6 +8608,13 @@
       "price": 298862,
       "price_toman": 298862,
       "price_irr": 2988620
+    },
+    {
+      "timestamp": 1796298767,
+      "date": "2026-12-03",
+      "price": 303268,
+      "price_toman": 303268,
+      "price_irr": 3032680
     }
   ]
 }
