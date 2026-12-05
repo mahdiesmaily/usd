@@ -3,14 +3,14 @@
   "title": "سکه بهار آزادی",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-05 08:07:23",
+  "updated_at": "2026-12-05 17:15:57",
   "total_records": 1224,
   "latest": {
-    "timestamp": 1796445443,
+    "timestamp": 1796478357,
     "date": "2026-12-05",
-    "price": 261000000,
-    "price_toman": 261000000,
-    "price_irr": 2610000000
+    "price": 258000000,
+    "price_toman": 258000000,
+    "price_irr": 2580000000
   },
   "history": [
     {
@@ -10903,11 +10903,11 @@
       "price_irr": 2610000000
     },
     {
-      "timestamp": 1796445443,
+      "timestamp": 1796478357,
       "date": "2026-12-05",
-      "price": 261000000,
-      "price_toman": 261000000,
-      "price_irr": 2610000000
+      "price": 258000000,
+      "price_toman": 258000000,
+      "price_irr": 2580000000
     }
   ]
 }
