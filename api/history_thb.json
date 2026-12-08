@@ -3,14 +3,14 @@
   "title": "بات تایلند",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2026-12-08 03:09:08",
+  "updated_at": "2026-12-08 12:07:02",
   "total_records": 1234,
   "latest": {
-    "timestamp": 1796686748,
+    "timestamp": 1796719022,
     "date": "2026-12-08",
-    "price": 8810,
-    "price_toman": 8810,
-    "price_irr": 88100
+    "price": 8730,
+    "price_toman": 8730,
+    "price_irr": 87300
   },
   "history": [
     {
@@ -8645,11 +8645,11 @@
       "price_irr": 87800
     },
     {
-      "timestamp": 1796686748,
+      "timestamp": 1796719022,
       "date": "2026-12-08",
-      "price": 8810,
-      "price_toman": 8810,
-      "price_irr": 88100
+      "price": 8730,
+      "price_toman": 8730,
+      "price_irr": 87300
     }
   ]
 }
