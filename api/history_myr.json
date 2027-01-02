@@ -3,11 +3,11 @@
   "title": "رینگیت مالزی",
   "unit": "تومان",
   "timezone": "Asia/Tehran",
-  "updated_at": "2027-01-01 23:57:27",
-  "total_records": 1258,
+  "updated_at": "2027-01-02 05:00:05",
+  "total_records": 1259,
   "latest": {
-    "timestamp": 1798835247,
-    "date": "2027-01-01",
+    "timestamp": 1798853405,
+    "date": "2027-01-02",
     "price": 70880,
     "price_toman": 70880,
     "price_irr": 708800
@@ -8815,6 +8815,13 @@
     {
       "timestamp": 1798835247,
       "date": "2027-01-01",
+      "price": 70880,
+      "price_toman": 70880,
+      "price_irr": 708800
+    },
+    {
+      "timestamp": 1798853405,
+      "date": "2027-01-02",
       "price": 70880,
       "price_toman": 70880,
       "price_irr": 708800
